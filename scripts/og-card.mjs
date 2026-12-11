@@ -85,7 +85,7 @@ const page = (deco) => `<!doctype html><meta charset="utf-8"><link href="https:/
 <svg width="1200" height="630" style="position:absolute;inset:0">${deco}</svg>
 <div style="position:relative">${tile(220)}</div>
 <div style="position:relative;text-align:center"><div style="font-size:44px;font-weight:600;letter-spacing:-0.02em">Arif Taha Bülbül</div>
-<div class="m" style="font-size:20px;color:#555;margin-top:12px">ariftahab.github.io</div></div></body>`;
+<div class="m" style="font-size:20px;color:#555;margin-top:12px">ariftahab.dev</div></div></body>`;
 
 const base = { step: 6, turn: 0.1, gap: 7, curl: 0.55, spread: 260, w: [4, 7], branches: 2 };
 const variants = [
