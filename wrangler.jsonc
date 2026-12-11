@@ -1,0 +1,10 @@
+{
+  // Static Astro site on Cloudflare Workers: no Worker script, only the built files in dist/.
+  "name": "ariftahab-dev",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./dist/",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
