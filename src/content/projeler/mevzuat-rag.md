@@ -143,4 +143,4 @@ Validation setindeki 21 yanlış cevabın 19'unda sorun retrieval'da, 2'sinde mo
 
 Kilitli test seti henüz koşulmadı; bütün ayarlar bitince bir kez koşulacak.
 
-Aynı mevzuatın üstüne kurulu, araç çağıran bir sürümü ayrı bir proje olarak geliştirdim: [agentic-rag](/projeler/agentic-rag/). Orada bu pipeline, agent'ın tool'larından biri.
+Aynı mevzuatın üstüne kurulu, araç çağıran bir sürümü ayrı bir proje olarak geliştirdim: [agentic-rag](/tr/projeler/agentic-rag/). Orada bu pipeline, agent'ın tool'larından biri.

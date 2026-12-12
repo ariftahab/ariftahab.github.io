@@ -15,7 +15,7 @@ I picked Gemini 4 Neon as the second model. I'd liked Neon's work before, especi
 
 ## Setup
 
-Doing it by hand was tedious: copy the files, paste them into another window, bring the answer back. Instead I wrote a small MCP server that works through the Antigravity CLI (`agy`): [neon-review-mcp](/en/projects/neon-review-mcp/). Now saying "have Neon review this" in a Claude Code session is enough. The server sends the relevant files and the diff to Neon, and the findings come back to Claude.
+Doing it by hand was tedious: copy the files, paste them into another window, bring the answer back. Instead I wrote a small MCP server that works through the Antigravity CLI (`agy`): [neon-review-mcp](/projects/neon-review-mcp/). Now saying "have Neon review this" in a Claude Code session is enough. The server sends the relevant files and the diff to Neon, and the findings come back to Claude.
 
 ## First test
 

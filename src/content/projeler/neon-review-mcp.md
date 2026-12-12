@@ -25,7 +25,7 @@ diagram:
 
 neon-review-mcp, Claude Code'un bitirdiği bir işi ikinci bir modele, Gemini 4 Neon'a review ettiren bir MCP sunucusu. Claude'a "Neon'a review ettir" demek yetiyor: sunucu ilgili dosyaları ve `git diff`'i toplayıp Antigravity CLI'ye (`agy`) veriyor, Neon'un bulgularını Claude'a geri getiriyor. Claude da bu bulguları tek tek doğrulayıp düzeltiyor.
 
-Tek dosyalık bir Python sunucusu (`server.py`, ~190 satır). Bağımlılıkları dosyanın başında yazılı, `uv` kendisi kuruyor. Claude Code plugin'i ve kendi marketplace'i olarak paketlendi, tek komutla kuruluyor. Neden yazdığımı [ayrı bir yazıda](/yazilar/opus-ve-neon/) anlattım.
+Tek dosyalık bir Python sunucusu (`server.py`, ~190 satır). Bağımlılıkları dosyanın başında yazılı, `uv` kendisi kuruyor. Claude Code plugin'i ve kendi marketplace'i olarak paketlendi, tek komutla kuruluyor. Neden yazdığımı [ayrı bir yazıda](/tr/yazilar/opus-ve-neon/) anlattım.
 
 ## Ne işe yarıyor?
 

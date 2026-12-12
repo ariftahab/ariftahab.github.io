@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import { NAME, GITHUB, LINKEDIN, u } from "../lib/site";
-import { LANGS, href, parsePath, other, t, type Lang } from "../lib/i18n";
+import { LANGS, DEFAULT_LANG, href, parsePath, other, t, type Lang } from "../lib/i18n";
 
 interface Props {
   title?: string;
@@ -59,6 +59,7 @@ const person = {
   <meta name="twitter:image" content={ogImage} />
   {isHome && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
   {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(alternates[l], Astro.site)} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL(alternates[DEFAULT_LANG], Astro.site)} />
   <link rel="icon" href={u("favicon.svg")} type="image/svg+xml" />
   <link rel="icon" href={u("favicon-32.png")} type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href={u("apple-touch-icon.png")} />

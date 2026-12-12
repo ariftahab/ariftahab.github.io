@@ -1,0 +1,9 @@
+# Since 2026-12-12 English is at the root and Turkish under /tr/. Old links keep working.
+/en /  301
+/en/* /:splat 301
+/projeler /tr/projeler/ 301
+/projeler/* /tr/projeler/:splat 301
+/yazilar /tr/yazilar/ 301
+/yazilar/* /tr/yazilar/:splat 301
+/iletisim /tr/iletisim/ 301
+/iletisim/ /tr/iletisim/ 301

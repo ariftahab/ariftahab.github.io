@@ -1,24 +1,24 @@
 ---
-// GitHub Pages serves dist/404.html for any missing path, in either language.
-// The page is built in Turkish; the inline script swaps the text to English for paths under /en/.
+// Cloudflare serves dist/404.html for any missing path, in either language.
+// The page is built in English; the inline script swaps the text to Turkish for paths under /tr/.
 import Base from "../layouts/Base.astro";
 import BackHome from "../components/BackHome.astro";
 ---
-<Base title="Sayfa bulunamadı">
+<Base title="Page not found">
   <header>
     <p class="mono" style="color: var(--dim)">404</p>
-    <h1 style="margin-top: 8px" data-en="This page doesn't exist.">Bu sayfa yok.</h1>
-    <p data-en="The page you're looking for may have moved, or never existed.">Aradığın sayfa taşınmış ya da hiç olmamış olabilir.</p>
+    <h1 style="margin-top: 8px" data-tr="Bu sayfa yok.">This page doesn't exist.</h1>
+    <p data-tr="Aradığın sayfa taşınmış ya da hiç olmamış olabilir.">The page you're looking for may have moved, or never existed.</p>
   </header>
-  <BackHome lang="tr" />
+  <BackHome lang="en" />
 </Base>
 <script is:inline>
-  if (/^\/en(\/|$)/.test(location.pathname)) {
-    document.documentElement.lang = "en";
-    document.title = "Page not found · Arif Taha Bülbül";
-    document.querySelectorAll("[data-en]").forEach((el) => (el.textContent = el.dataset.en));
+  if (/^\/tr(\/|$)/.test(location.pathname)) {
+    document.documentElement.lang = "tr";
+    document.title = "Sayfa bulunamadı · Arif Taha Bülbül";
+    document.querySelectorAll("[data-tr]").forEach((el) => (el.textContent = el.dataset.tr));
     const home = document.querySelector(".back-home a");
-    home.textContent = "← back to home";
-    home.href = "/en/";
+    home.textContent = "← ana sayfaya dön";
+    home.href = "/tr/";
   }
 </script>

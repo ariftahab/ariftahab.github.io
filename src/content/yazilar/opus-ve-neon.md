@@ -15,7 +15,7 @@ Bir model kendi işini review ederken, işi yazarken yaptığı varsayımları b
 
 ## Kurulum
 
-Elle yapmak zahmetliydi: dosyaları kopyala, başka bir pencereye yapıştır, cevabı geri getir. Bunun yerine Antigravity CLI (`agy`) üzerinden çalışan küçük bir MCP sunucusu yazdım: [neon-review-mcp](/projeler/neon-review-mcp/). Artık Claude Code oturumunda "Neon'a review ettir" demem yetiyor. Sunucu ilgili dosyaları ve diff'i Neon'a gönderiyor, bulgular Claude'a geri geliyor.
+Elle yapmak zahmetliydi: dosyaları kopyala, başka bir pencereye yapıştır, cevabı geri getir. Bunun yerine Antigravity CLI (`agy`) üzerinden çalışan küçük bir MCP sunucusu yazdım: [neon-review-mcp](/tr/projeler/neon-review-mcp/). Artık Claude Code oturumunda "Neon'a review ettir" demem yetiyor. Sunucu ilgili dosyaları ve diff'i Neon'a gönderiyor, bulgular Claude'a geri geliyor.
 
 ## İlk test
 

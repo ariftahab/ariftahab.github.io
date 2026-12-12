@@ -29,7 +29,7 @@ diagram:
 
 ## Özet
 
-agentic-rag, Mühendislik Fakültesi öğrencileri ve danışman hocalar için tool çağıran bir LLM agent. Mevzuatı arıyor, öğrencinin transkriptini okuyor, mezuniyet ve not hesaplarını kodla yapıyor, ders programından şube çakışmalarına bakıyor ve her bilginin kaynağını gösteriyor. [mevzuat-rag](/projeler/mevzuat-rag/)'in retrieval hattını tool'lardan biri olarak kullanıyor.
+agentic-rag, Mühendislik Fakültesi öğrencileri ve danışman hocalar için tool çağıran bir LLM agent. Mevzuatı arıyor, öğrencinin transkriptini okuyor, mezuniyet ve not hesaplarını kodla yapıyor, ders programından şube çakışmalarına bakıyor ve her bilginin kaynağını gösteriyor. [mevzuat-rag](/tr/projeler/mevzuat-rag/)'in retrieval hattını tool'lardan biri olarak kullanıyor.
 
 Agent döngüsünü Anthropic SDK ile elle yazdım, framework kullanmadım. Model Claude Haiku; 15 tool'u var, hiçbir tool'un çözemediği hesaplarda Python yazıp Anthropic'in izole sandbox'ında çalıştırıyor. Ayarlamada hiç kullanmadığım 110 soruluk validation setinde 107 cevap anlamca doğru, prompt injection denemelerinin 10'unda da yönergeye uydu.
 

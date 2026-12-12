@@ -1,9 +1,10 @@
-// Two languages: Turkish at the site root, English under /en/. Each section has its own slug per language.
-export const LANGS = ["tr", "en"] as const;
+// Two languages: English at the site root (the default), Turkish under /tr/. Each section has its own slug per language.
+export const LANGS = ["en", "tr"] as const;
+export const DEFAULT_LANG: Lang = "en";
 export type Lang = (typeof LANGS)[number];
 export type Page = "home" | "projects" | "posts" | "contact";
 
-const PREFIX: Record<Lang, string> = { tr: "", en: "en/" };
+const PREFIX: Record<Lang, string> = { en: "", tr: "tr/" };
 const SLUG: Record<Lang, Record<Exclude<Page, "home">, string>> = {
   tr: { projects: "projeler", posts: "yazilar", contact: "iletisim" },
   en: { projects: "projects", posts: "posts", contact: "contact" },
@@ -11,7 +12,7 @@ const SLUG: Record<Lang, Record<Exclude<Page, "home">, string>> = {
 
 const base = () => import.meta.env.BASE_URL.replace(/\/$/, "");
 
-/** URL of a page in a language, e.g. href("en", "projects", "cyclar") -> "/en/projects/cyclar/". */
+/** URL of a page in a language, e.g. href("tr", "projects", "cyclar") -> "/tr/projeler/cyclar/". */
 export function href(lang: Lang, page: Page, id?: string): string {
   const parts = [PREFIX[lang] + (page === "home" ? "" : SLUG[lang][page] + "/")];
   if (id) parts.push(`${id}/`);
@@ -21,9 +22,9 @@ export function href(lang: Lang, page: Page, id?: string): string {
 /** Splits a pathname into language, page and id. Unknown paths fall back to the home page. */
 export function parsePath(pathname: string): { lang: Lang; page: Page; id?: string } {
   let rest = pathname.slice(base().length).replace(/^\/+/, "");
-  let lang: Lang = "tr";
-  if (rest === "en" || rest.startsWith("en/")) {
-    lang = "en";
+  let lang: Lang = "en";
+  if (rest === "tr" || rest.startsWith("tr/")) {
+    lang = "tr";
     rest = rest.slice(2).replace(/^\/+/, "");
   }
   const [seg, id] = rest.split("/").filter(Boolean);

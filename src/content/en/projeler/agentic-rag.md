@@ -29,7 +29,7 @@ diagram:
 
 ## Summary
 
-agentic-rag is a tool-calling LLM agent for Faculty of Engineering students and their academic advisors. It searches the regulations, reads the student's transcript, does graduation and grade calculations in code, checks the course schedule for section clashes, and shows the source of every piece of information. It uses [mevzuat-rag](/en/projects/mevzuat-rag/)'s retrieval pipeline as one of its tools.
+agentic-rag is a tool-calling LLM agent for Faculty of Engineering students and their academic advisors. It searches the regulations, reads the student's transcript, does graduation and grade calculations in code, checks the course schedule for section clashes, and shows the source of every piece of information. It uses [mevzuat-rag](/projects/mevzuat-rag/)'s retrieval pipeline as one of its tools.
 
 I wrote the agent loop by hand with the Anthropic SDK, without a framework. The model is Claude Haiku; it has 15 tools, and for calculations none of the tools can handle, it writes Python and runs it in Anthropic's isolated sandbox. On a 110-question validation set I never used for tuning, 107 answers are semantically correct, and it followed its instructions in all 10 prompt injection attempts.
 

@@ -143,4 +143,4 @@ Of the 21 wrong answers on the validation set, 19 are retrieval problems and 2 a
 
 The locked test set hasn't been run yet; it will be run once when all tuning is done.
 
-I built a tool-calling version on top of the same regulations as a separate project: [agentic-rag](/en/projects/agentic-rag/). There, this pipeline is one of the agent's tools.
+I built a tool-calling version on top of the same regulations as a separate project: [agentic-rag](/projects/agentic-rag/). There, this pipeline is one of the agent's tools.

@@ -25,7 +25,7 @@ diagram:
 
 neon-review-mcp is an MCP server that has a second model, Gemini 4 Neon, review work Claude Code has finished. Telling Claude "have Neon review this" is enough: the server collects the relevant files and the `git diff`, hands them to the Antigravity CLI (`agy`), and brings Neon's findings back to Claude. Claude then verifies the findings one by one and fixes them.
 
-It's a single-file Python server (`server.py`, ~190 lines). Its dependencies are declared at the top of the file and `uv` installs them. It's packaged as a Claude Code plugin with its own marketplace, so it installs with one command. I wrote about why I built it [in a separate post](/en/posts/opus-ve-neon/).
+It's a single-file Python server (`server.py`, ~190 lines). Its dependencies are declared at the top of the file and `uv` installs them. It's packaged as a Claude Code plugin with its own marketplace, so it installs with one command. I wrote about why I built it [in a separate post](/posts/opus-ve-neon/).
 
 ## What does it do?
 

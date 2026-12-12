@@ -1,6 +1,6 @@
 ---
-import Post from "../../../views/Post.astro";
-import { getPosts } from "../../../lib/site";
+import Post from "../../views/Post.astro";
+import { getPosts } from "../../lib/site";
 
 export async function getStaticPaths() {
   return (await getPosts("en")).map((post) => ({ params: { id: post.id }, props: { post } }));

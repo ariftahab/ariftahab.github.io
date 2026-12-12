@@ -1,6 +1,6 @@
 ---
-import Project from "../../views/Project.astro";
-import { getProjects } from "../../lib/site";
+import Project from "../../../views/Project.astro";
+import { getProjects } from "../../../lib/site";
 
 export async function getStaticPaths() {
   return (await getProjects("tr")).map((project) => ({ params: { id: project.id }, props: { project } }));
