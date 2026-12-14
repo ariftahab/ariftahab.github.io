@@ -7,6 +7,9 @@ stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
 github: https://github.com/ariftahab/poe2-assistant
 openSource: true
+
+gallery:
+  - { src: img/poe2-assistant/workspace.jpg, alt: "çalışma alanı: build ortamları, ekipman ve sohbet" }
 ---
 
 ## Özet
@@ -21,8 +24,6 @@ Path of Exile 2'de bir build'i değerlendirmek aynı anda ekipman, yetenek taşl
 - **Path of Building 2 ve Mobalytics içe aktarma.** PoB2 paylaşım kodu, `pobb.in` bağlantısı, Mobalytics build URL'si ya da bilgisayardaki yerel PoB2 XML dosyasını tek tıkla yenileyerek karakteri çekiyor ve gerçek oyun içi görsellerle zenginleştiriyor.
 - **Sayısal hesapları LLM'e bırakmama.** Oyun içinden `Ctrl+C` ile kopyalanan eşyaların pDPS, eDPS, toplam DPS, kritik ve direnç değerleri ile pasif ağaçtaki en kısa yol puan maliyeti model cevap yazmadan önce kodla hesaplanıyor.
 - **Kalıcı Build Memory.** Her karakter ortamı kendi sohbet geçmişi ve sabitlenmiş karakter özetiyle SQLite'ta (`sessions.db`) saklanıyor; sohbetler `agy` tarafında kaldığı yerden devam ediyor.
-
-![PoE 2 Assistant çalışma alanı: sol panelde build ortamları, ortada ekipman/yetenek/pasif ağacı, sağda sohbet](/img/poe2-assistant/workspace.jpg)
 
 ## Teknik kısım
 

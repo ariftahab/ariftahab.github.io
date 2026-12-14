@@ -7,6 +7,9 @@ stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
 github: https://github.com/ariftahab/poe2-assistant
 openSource: true
+
+gallery:
+  - { src: img/poe2-assistant/workspace.jpg, alt: "workspace: build environments, equipment and chat" }
 ---
 
 ## Summary
@@ -21,8 +24,6 @@ Evaluating a Path of Exile 2 build means jumping constantly between gear, active
 - **Path of Building 2 and Mobalytics import.** Imports characters from a PoB2 share code, a `pobb.in` link, a Mobalytics build URL, or a 1-click refresh of local PoB2 XML files on disk, enriching gear and gems with live wiki artwork.
 - **Deterministic math before the LLM.** Raw `Ctrl+C` item text copied from the game is parsed into exact pDPS, eDPS, total DPS, crit and resistances, and passive tree shortest-path point costs are computed in code before the model writes an answer.
 - **Persistent Build Memory.** Each build environment keeps its own chat history and pinned character snapshot in SQLite (`sessions.db`), with stateful `agy` conversation resume.
-
-![PoE 2 Assistant workspace: build environments on the left, equipment/skills/passive tree in the center, chat on the right](/img/poe2-assistant/workspace.jpg)
 
 ## Technical details
 

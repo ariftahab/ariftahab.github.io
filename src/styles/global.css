@@ -129,3 +129,7 @@ article .prose { margin-top: 32px; }
 .project .row-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .p-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .badge { font-size: 11px; line-height: 1.4; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(126, 231, 135, 0.35); color: var(--accent); background: rgba(126, 231, 135, 0.06); white-space: nowrap; }
+
+/* single wide screenshot in gallery fits container cleanly */
+.gallery figure:only-child { flex: 1 1 auto; }
+.gallery figure:only-child img { width: 100%; height: auto; }
