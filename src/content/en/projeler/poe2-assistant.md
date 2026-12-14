@@ -7,25 +7,6 @@ stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
 github: https://github.com/ariftahab/poe2-assistant
 openSource: true
-
-diagram:
-  cols: 6
-  caption: character data is imported from PoB2 or Mobalytics; passive routing, item DPS and wiki queries run deterministically, and the LLM writes analysis only from that verified context
-  nodes:
-    - { id: ui, label: workspace, sub: Next.js · drag & drop, col: 0, row: 0 }
-    - { id: api, label: FastAPI, sub: single server · stream, col: 2, row: 0, hl: true }
-    - { id: agy, label: agy CLI, sub: Gemini 4 Neon, col: 4, row: 0 }
-    - { id: ans, label: analysis, sub: build advice, col: 5, row: 0, hl: true }
-    - { id: tools, label: PoE 2 engine, sub: "5,422 nodes · DPS · wiki", col: 2, row: 1, store: true }
-    - { id: db, label: Build Memory, sub: SQLite sessions, col: 4, row: 1, store: true }
-    - { id: import, label: PoB2 / Mobalytics, sub: code · link · local XML, col: 0, row: 1 }
-  edges:
-    - { from: ui, to: api, both: true }
-    - { from: api, to: agy, both: true, label: stream-json }
-    - { from: agy, to: ans }
-    - { from: import, to: ui }
-    - { from: api, to: tools, both: true, dashed: true }
-    - { from: api, to: db, both: true, dashed: true }
 ---
 
 ## Summary

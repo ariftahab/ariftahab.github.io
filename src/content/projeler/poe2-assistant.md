@@ -7,25 +7,6 @@ stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
 github: https://github.com/ariftahab/poe2-assistant
 openSource: true
-
-diagram:
-  cols: 6
-  caption: karakter verisi PoB2 veya Mobalytics'ten çekilir; pasif rota, eşya DPS'i ve wiki sorguları deterministik çalışır, LLM yalnız bu doğrulanmış bağlamla analiz yazar
-  nodes:
-    - { id: ui, label: çalışma alanı, sub: Next.js · sürükle-bırak, col: 0, row: 0 }
-    - { id: api, label: FastAPI, sub: tek sunucu · stream, col: 2, row: 0, hl: true }
-    - { id: agy, label: agy CLI, sub: Gemini 4 Neon, col: 4, row: 0 }
-    - { id: ans, label: analiz, sub: build tavsiyesi, col: 5, row: 0, hl: true }
-    - { id: tools, label: PoE 2 motoru, sub: "5.422 pasif · DPS · wiki", col: 2, row: 1, store: true }
-    - { id: db, label: Build Memory, sub: SQLite oturumları, col: 4, row: 1, store: true }
-    - { id: import, label: PoB2 / Mobalytics, sub: kod · link · yerel XML, col: 0, row: 1 }
-  edges:
-    - { from: ui, to: api, both: true }
-    - { from: api, to: agy, both: true, label: stream-json }
-    - { from: agy, to: ans }
-    - { from: import, to: ui }
-    - { from: api, to: tools, both: true, dashed: true }
-    - { from: api, to: db, both: true, dashed: true }
 ---
 
 ## Özet
