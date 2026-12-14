@@ -6,6 +6,8 @@ year: 2026
 stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
 github: https://github.com/ariftahab/poe2-assistant
+url: https://pathofassistant.ariftahab.dev
+preview: img/poe2-assistant/site-preview.png
 openSource: true
 
 gallery:

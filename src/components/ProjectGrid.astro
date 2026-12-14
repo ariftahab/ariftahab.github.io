@@ -6,19 +6,44 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t[lang];
 const projects = await getProjects(lang);
+const base = import.meta.env.BASE_URL;
+const hostOf = (url: string) => {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return url;
+  }
+};
 ---
 <div class="projects">
-  {projects.map((p) => (
-    <a class="project" href={href(lang, "projects", p.id)}>
-      <div class="row">
-        <span class="name">{p.data.title}</span>
-        <span class="row-right">
-          {p.data.openSource && <span class="badge mono">{s.openSource}</span>}
-          <span class="year mono">{p.data.year}</span>
-        </span>
-      </div>
-      <p>{p.data.summary}</p>
-      <div class="stack mono">{p.data.stack.join(" · ")}</div>
-    </a>
-  ))}
+  {projects.map((p) => {
+    const external = Boolean(p.data.url);
+    const link = p.data.url ?? href(lang, "projects", p.id);
+    return (
+      <a
+        class={`project${p.data.preview ? " has-preview" : ""}`}
+        href={link}
+        target={external ? "_blank" : undefined}
+        rel={external ? "noopener noreferrer" : undefined}
+      >
+        {p.data.preview && (
+          <div class="project-preview">
+            <img src={`${base}${p.data.preview}`} alt={p.data.title} loading="lazy" />
+          </div>
+        )}
+        <div class="row">
+          <span class="name">{p.data.title}</span>
+          <span class="row-right">
+            {p.data.openSource && <span class="badge mono">{s.openSource}</span>}
+            <span class="year mono">{p.data.year}</span>
+          </span>
+        </div>
+        <p>{p.data.summary}</p>
+        <div class="project-foot mono">
+          <span class="stack">{p.data.stack.join(" · ")}</span>
+          {p.data.url && <span class="host">{hostOf(p.data.url)}</span>}
+        </div>
+      </a>
+    );
+  })}
 </div>
