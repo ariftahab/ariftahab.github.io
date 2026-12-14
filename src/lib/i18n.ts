@@ -53,6 +53,7 @@ export const t = {
     backHome: "← ana sayfaya dön",
     email: "e-posta",
     diagram: "sistem şeması",
+    openSource: "açık kaynak",
   },
   en: {
     description: "Personal site of Arif Taha Bülbül: projects and writing on RAG, agents and local models.",
@@ -71,5 +72,6 @@ export const t = {
     backHome: "← back to home",
     email: "email",
     diagram: "system diagram",
+    openSource: "open source",
   },
 } satisfies Record<Lang, Record<string, string>>;

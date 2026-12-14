@@ -15,6 +15,7 @@ const projectSchema = z.object({
   stack: z.array(z.string()),
   order: z.number(), // position on the home page, smallest first
   github: z.string().optional(), // leave out for private repos
+  openSource: z.boolean().optional(), // renders an open-source badge on cards and the project page
   diagram: diagramSchema.optional(), // system diagram; leave out when a diagram would add nothing
   // Screenshots shown as a horizontally scrolling strip. src is relative to public/ (e.g. img/cyclar/harita.png).
   gallery: z.array(z.object({ src: z.string(), alt: z.string() })).optional(),

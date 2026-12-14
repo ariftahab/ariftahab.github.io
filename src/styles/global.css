@@ -124,3 +124,8 @@ article .prose { margin-top: 32px; }
 .bar nav .lang .on { color: var(--fg); }
 .bar nav .lang a { color: var(--dim); }
 .bar nav .lang a:hover { color: var(--accent); }
+
+/* open-source badge on project cards and project headers */
+.project .row-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.p-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.badge { font-size: 11px; line-height: 1.4; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(126, 231, 135, 0.35); color: var(--accent); background: rgba(126, 231, 135, 0.06); white-space: nowrap; }

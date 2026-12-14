@@ -1,15 +1,22 @@
 ---
 import { getProjects } from "../lib/site";
-import { href, type Lang } from "../lib/i18n";
+import { href, t, type Lang } from "../lib/i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const s = t[lang];
 const projects = await getProjects(lang);
 ---
 <div class="projects">
   {projects.map((p) => (
     <a class="project" href={href(lang, "projects", p.id)}>
-      <div class="row"><span class="name">{p.data.title}</span><span class="year mono">{p.data.year}</span></div>
+      <div class="row">
+        <span class="name">{p.data.title}</span>
+        <span class="row-right">
+          {p.data.openSource && <span class="badge mono">{s.openSource}</span>}
+          <span class="year mono">{p.data.year}</span>
+        </span>
+      </div>
       <p>{p.data.summary}</p>
       <div class="stack mono">{p.data.stack.join(" · ")}</div>
     </a>

@@ -22,7 +22,10 @@ const alternates = { [o]: translated ? href(o, "projects", project.id) : href(o,
   <a class="back mono" href={href(lang, "projects")}>← {s.projects}</a>
 
   <div class="p-head">
-    <h1>{d.title}</h1>
+    <div class="p-title-row">
+      <h1>{d.title}</h1>
+      {d.openSource && <span class="badge mono">{s.openSource}</span>}
+    </div>
     <p class="lead">{d.lead}</p>
     <div class="meta mono">
       <span>{d.year}</span>
