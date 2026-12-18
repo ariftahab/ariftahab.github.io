@@ -26,7 +26,6 @@ const alternates = { [o]: translated ? href(o, "projects", project.id) : href(o,
     <div class="p-title-row">
       <h1>{d.title}</h1>
       {d.openSource && <span class="badge mono">{s.openSource}</span>}
-      {d.github && <Stars github={d.github} />}
     </div>
     <p class="lead">{d.lead}</p>
     <div class="meta mono">
@@ -34,6 +33,7 @@ const alternates = { [o]: translated ? href(o, "projects", project.id) : href(o,
       <span>{d.stack.join(" · ")}</span>
     </div>
     {d.github && <a class="gh mono" href={d.github}>{s.viewOnGithub}</a>}
+    {d.github && <Stars github={d.github} />}
   </div>
 
   {d.diagram && <Diagram diagram={d.diagram} lang={lang} />}

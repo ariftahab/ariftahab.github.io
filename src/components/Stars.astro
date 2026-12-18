@@ -9,7 +9,7 @@ const stars = repo ? await getStars(repo) : undefined;
 ---
 {repo && (
   <span class="stars mono" data-repo={repo} hidden={!stars} title="GitHub stars">
-    ★ <span class="stars-count">{stars ?? ""}</span>
+    <span class="stars-icon">★</span> <span class="stars-count">{stars ?? ""}</span>
   </span>
 )}
 
