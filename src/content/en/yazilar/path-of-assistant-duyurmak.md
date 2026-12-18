@@ -9,7 +9,7 @@ In [the previous post](/posts/path-of-assistant-dev-log/) I covered the technica
 
 ## What worked best: video
 
-I'm putting this first because it made by far the biggest difference. 97% of the views on my own X account came from the three posts with video. The posts with only text or a screenshot reached a few hundred, at most a few thousand people.
+I'm putting this first because it made by far the biggest difference. 97% of the views on my own X account came from the three posts with video and the replies under them. The posts with only text or a screenshot reached a few hundred, at most a few thousand people.
 
 I made two videos. The first is a 1-minute overview: importing a PoB2 build, Act resistance analysis, support gem suggestions, passive tree routing and Ctrl+C item comparison.
 
@@ -60,7 +60,7 @@ One more thing I learned: **say what you want.** In one post I wrote plainly tha
 
 ## Results
 
-In the first 3 days the posts on X got over 180K views and more than 2,700 engagements. Over 1,500 of those were bookmarks, more than the likes. On GitHub it got 50 stars and 6 forks. I merged seven pull requests from three different people.
+In the first 4 days the posts on X got over 194K views and more than 2,900 engagements. Over 1,600 of those were bookmarks, more than the likes. On GitHub it got 50 stars and 6 forks. I merged seven pull requests from three different people.
 
 ## What I learned
 

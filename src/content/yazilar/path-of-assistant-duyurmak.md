@@ -9,7 +9,7 @@ proje: poe2-assistant
 
 ## En çok işe yarayan: video
 
-Bunu en başa koyuyorum çünkü farkı açık ara bu yarattı. Kendi X hesabımdaki görüntülenmelerin %97'si videolu üç paylaşımdan geldi. Sadece yazı ya da ekran görüntüsü olan paylaşımlar birkaç yüz, en fazla birkaç bin kişiye ulaştı.
+Bunu en başa koyuyorum çünkü farkı açık ara bu yarattı. Kendi X hesabımdaki görüntülenmelerin %97'si videolu üç paylaşımdan ve altlarındaki yanıtlardan geldi. Sadece yazı ya da ekran görüntüsü olan paylaşımlar birkaç yüz, en fazla birkaç bin kişiye ulaştı.
 
 İki video hazırladım. Birincisi 1 dakikalık genel tanıtım: PoB2 build'ini içe aktarma, Act direnç analizi, destek taşı önerileri, pasif ağaç rotası ve Ctrl+C ile item karşılaştırması.
 
@@ -60,7 +60,7 @@ Bir de şunu öğrendim: **ne istediğini söyle.** Paylaşımlardan birinde aç
 
 ## Sonuç
 
-İlk 3 günde X'teki paylaşımlar 180 binden fazla görüntülendi ve 2.700'den fazla etkileşim aldı. Bunun 1.500'den fazlası kaydetme, yani beğeniden bile fazla. GitHub'da 50 star ve 6 fork geldi. Üç farklı kişiden yedi PR birleştirdim.
+İlk 4 günde X'teki paylaşımlar 194 binden fazla görüntülendi ve 2.900'den fazla etkileşim aldı. Bunun 1.600'den fazlası kaydetme, yani beğeniden bile fazla. GitHub'da 50 star ve 6 fork geldi. Üç farklı kişiden yedi PR birleştirdim.
 
 ## Öğrendiklerim
 

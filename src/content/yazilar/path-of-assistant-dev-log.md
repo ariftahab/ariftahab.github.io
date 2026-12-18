@@ -54,7 +54,7 @@ Altı günde 87 commit ve 9 sürüm.
 
 ## Yayından sonra
 
-Projeyi X'te paylaştım ve beklemediğim bir ilgi gördü. Paylaşımlar 3 günde 180 binden fazla görüntülendi ve 2.700'den fazla etkileşim aldı. Benim için en anlamlı rakam kaydetme sayısı oldu: 1.500'den fazla, yani beğeniden bile fazla. İnsanlar gönderiyi sonra kurup kullanmak için kaydetmiş.
+Projeyi X'te paylaştım ve beklemediğim bir ilgi gördü. Paylaşımlar 4 günde 194 binden fazla görüntülendi ve 2.900'den fazla etkileşim aldı. Benim için en anlamlı rakam kaydetme sayısı oldu: 1.600'den fazla, yani beğeniden bile fazla. İnsanlar gönderiyi sonra kurup kullanmak için kaydetmiş.
 
 GitHub'da 50 star ve 6 fork geldi. Ama asıl beni şaşırtan, üç farklı kişinin projeye kod göndermesi oldu. Yedi PR birleştirdim. Bunların arasında PoB2 import'unda bir SSRF açığını ve bir decompression-bomb riskini kapatan bir güvenlik düzeltmesi, uzun sohbetlerde arayüzün kasmasını çözen bir düzeltme ve trade linklerini oluşturan özelliğin ilk hali vardı. Başka birinin senin projene vakit ayırıp düzeltme göndermesi garip ve çok güzel bir his.
 

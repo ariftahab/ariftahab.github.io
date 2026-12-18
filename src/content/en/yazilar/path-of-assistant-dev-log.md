@@ -54,7 +54,7 @@ The risk here is GGG's rate limit. An IP that goes over it gets blocked from the
 
 ## After launch
 
-I shared the project on X, and it got far more attention than I expected. The posts got over 180K views and more than 2,700 engagements in 3 days. The number that meant the most to me was bookmarks: over 1,500, more than the likes. People saved the post to install and use later.
+I shared the project on X, and it got far more attention than I expected. The posts got over 194K views and more than 2,900 engagements in 4 days. The number that meant the most to me was bookmarks: over 1,600, more than the likes. People saved the post to install and use later.
 
 On GitHub it got 50 stars and 6 forks. What really surprised me, though, was three different people sending code. I merged seven pull requests. Among them were a security fix that closed an SSRF hole and a decompression-bomb risk in the PoB2 import, a fix for the UI lagging in long chats, and the first version of the feature that builds trade links. Someone else spending their time on your project and sending a fix is a strange and very nice feeling.
 
