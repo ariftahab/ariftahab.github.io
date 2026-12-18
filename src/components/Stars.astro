@@ -1,0 +1,37 @@
+---
+// GitHub star count for a repo. The count is fetched at build time so it is in the HTML,
+// then refreshed in the browser so it stays current between deploys. Renders nothing at 0 stars.
+import { getStars, repoOf } from "../lib/site";
+
+interface Props { github: string }
+const repo = repoOf(Astro.props.github);
+const stars = repo ? await getStars(repo) : undefined;
+---
+{repo && (
+  <span class="stars mono" data-repo={repo} hidden={!stars} title="GitHub stars">
+    ★ <span class="stars-count">{stars ?? ""}</span>
+  </span>
+)}
+
+<script>
+  const seen = new Map<string, Promise<number | undefined>>();
+  const fetchStars = (repo: string) => {
+    if (!seen.has(repo)) {
+      seen.set(
+        repo,
+        fetch(`https://api.github.com/repos/${repo}`)
+          .then((r) => (r.ok ? r.json() : undefined))
+          .then((d) => (typeof d?.stargazers_count === "number" ? d.stargazers_count : undefined))
+          .catch(() => undefined),
+      );
+    }
+    return seen.get(repo)!;
+  };
+  for (const el of document.querySelectorAll<HTMLElement>(".stars[data-repo]")) {
+    fetchStars(el.dataset.repo!).then((n) => {
+      if (n === undefined) return; // keep the build-time count (e.g. API rate limit)
+      el.querySelector(".stars-count")!.textContent = String(n);
+      el.hidden = n === 0;
+    });
+  }
+</script>

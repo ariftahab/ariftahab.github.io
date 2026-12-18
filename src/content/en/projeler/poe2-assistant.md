@@ -5,7 +5,7 @@ lead: An open-source, local-first Path of Exile 2 desktop app that imports Path 
 year: 2026
 stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
-github: https://github.com/ariftahab/poe2-assistant
+github: https://github.com/ariftahab/path-of-assistant
 url: https://pathofassistant.ariftahab.dev
 preview: img/poe2-assistant/cover.png
 openSource: true

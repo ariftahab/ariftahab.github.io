@@ -1,6 +1,7 @@
 ---
 import { getProjects } from "../lib/site";
 import { href, t, type Lang } from "../lib/i18n";
+import Stars from "./Stars.astro";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -35,6 +36,7 @@ const hostOf = (url: string) => {
           <span class="name">{p.data.title}</span>
           <span class="row-right">
             {p.data.openSource && <span class="badge mono">{s.openSource}</span>}
+            {p.data.github && <Stars github={p.data.github} />}
             <span class="year mono">{p.data.year}</span>
           </span>
         </div>

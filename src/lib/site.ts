@@ -30,7 +30,30 @@ export async function getProjects(lang: Lang) {
   return projects.sort((a, b) => a.data.order - b.data.order);
 }
 
-export type Post = Awaited<ReturnType<typeof getPosts>>[number];
+/** "https://github.com/owner/repo" -> "owner/repo" */
+export function repoOf(github: string): string | undefined {
+  return github.match(/github\.com\/([^/]+\/[^/#?]+)/)?.[1]?.replace(/\.git$/, "");
+}
+
+const starCache = new Map<string, Promise<number | undefined>>();
+
+/** Star count of a public repo at build time. Never fails the build: returns undefined when GitHub is unreachable. */
+export function getStars(repo: string): Promise<number | undefined> {
+  if (!starCache.has(repo)) {
+    const headers: Record<string, string> = { Accept: "application/vnd.github+json" };
+    if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    starCache.set(
+      repo,
+      fetch(`https://api.github.com/repos/${repo}`, { headers })
+        .then((r) => (r.ok ? r.json() : undefined))
+        .then((d) => (typeof d?.stargazers_count === "number" ? d.stargazers_count : undefined))
+        .catch(() => undefined),
+    );
+  }
+  return starCache.get(repo)!;
+}
+
+export type Post =Awaited<ReturnType<typeof getPosts>>[number];
 export type Project = Awaited<ReturnType<typeof getProjects>>[number];
 
 /** 2026-10-05 -> "2026.10" */

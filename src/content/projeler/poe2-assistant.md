@@ -5,7 +5,7 @@ lead: Path of Building 2 ve Mobalytics build'lerini içe aktaran, pasif ağaç y
 year: 2026
 stack: [fastapi, next.js, antigravity cli, sqlite]
 order: 7
-github: https://github.com/ariftahab/poe2-assistant
+github: https://github.com/ariftahab/path-of-assistant
 url: https://pathofassistant.ariftahab.dev
 preview: img/poe2-assistant/cover.png
 openSource: true
