@@ -106,6 +106,8 @@ svg.diagram .edge-label { fill: #6f6f6f; font-size: 10.5px; paint-order: stroke;
 .prose pre { margin-top: 16px; padding: 16px; background: #1b1b1b; border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; font-size: 13px; }
 .prose pre code { background: none; padding: 0; font-size: 13px; }
 .prose img { max-width: 100%; border-radius: 8px; margin-top: 16px; border: 1px solid var(--line); }
+.prose .video { margin-top: 16px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.prose .video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .prose table { margin-top: 16px; border-collapse: collapse; font-size: 15px; }
 .prose th, .prose td { border-bottom: 1px solid var(--line); padding: 8px 16px 8px 0; text-align: left; color: #c4c4c4; }
 article .prose { margin-top: 32px; }
