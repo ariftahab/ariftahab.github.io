@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-import { NAME, GITHUB, LINKEDIN, u } from "../lib/site";
+import { NAME, GITHUB, LINKEDIN, TWITTER, u } from "../lib/site";
 import { LANGS, DEFAULT_LANG, href, parsePath, other, t, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -31,7 +31,7 @@ const person = {
   name: NAME,
   alternateName: ["Arif Taha Bulbul", "Arif Bülbül", "Arif Bulbul"],
   url: new URL("/", Astro.site).href,
-  sameAs: [GITHUB, LINKEDIN],
+  sameAs: [GITHUB, LINKEDIN, TWITTER],
 };
 ---
 <!doctype html>

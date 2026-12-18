@@ -6,6 +6,7 @@ export const EMAIL = "ariftahabulbul@gmail.com";
 export const GITHUB = "https://github.com/ariftahab";
 export const LINKEDIN = "https://www.linkedin.com/in/arif-taha-b%C3%BClb%C3%BCl-824a451b4/";
 export const LINKEDIN_LABEL = "linkedin.com/in/arif-taha-bülbül";
+export const TWITTER = "https://x.com/ariftahab";
 
 /** Prefixes a site path with the configured base (e.g. "/" or "/blog"). */
 export function u(path = ""): string {
