@@ -27,6 +27,8 @@ Evaluating a Path of Exile 2 build means jumping constantly between gear, active
 - **Deterministic math before the LLM.** Raw `Ctrl+C` item text copied from the game is parsed into exact pDPS, eDPS, total DPS, crit and resistances, and passive tree shortest-path point costs are computed in code before the model writes an answer.
 - **Persistent Build Memory.** Each build environment keeps its own chat history and pinned character snapshot in SQLite (`sessions.db`), with stateful `agy` conversation resume.
 
+You can try the item part without installing anything: the [weapon DPS calculator](https://pathofassistant.ariftahab.dev/dps-calculator/) runs in the browser. The site also explains [how the app tests changes in Path of Building 2](https://pathofassistant.ariftahab.dev/pob2-ai/) and how to use it as an [MCP server](https://pathofassistant.ariftahab.dev/mcp/).
+
 ## Technical details
 
 ### Deterministic PoE 2 tools

@@ -27,6 +27,8 @@ Path of Exile 2'de bir build'i değerlendirmek aynı anda ekipman, yetenek taşl
 - **Sayısal hesapları LLM'e bırakmama.** Oyun içinden `Ctrl+C` ile kopyalanan eşyaların pDPS, eDPS, toplam DPS, kritik ve direnç değerleri ile pasif ağaçtaki en kısa yol puan maliyeti model cevap yazmadan önce kodla hesaplanıyor.
 - **Kalıcı Build Memory.** Her karakter ortamı kendi sohbet geçmişi ve sabitlenmiş karakter özetiyle SQLite'ta (`sessions.db`) saklanıyor; sohbetler `agy` tarafında kaldığı yerden devam ediyor.
 
+Eşya kısmını kurulum yapmadan deneyebilirsin: [silah DPS hesaplayıcı](https://pathofassistant.ariftahab.dev/dps-calculator/) tarayıcıda çalışıyor. Sitede ayrıca [uygulamanın değişiklikleri Path of Building 2'de nasıl denediği](https://pathofassistant.ariftahab.dev/pob2-ai/) ve [MCP sunucusu](https://pathofassistant.ariftahab.dev/mcp/) olarak nasıl kullanılacağı anlatılıyor.
+
 ## Teknik kısım
 
 ### Deterministik PoE 2 araçları
